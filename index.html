@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F766E">
+  <title>Necessidade ou desejo? · EduMind$</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#quiz">Pular para o quiz</a>
+
+  <!-- Cabeçalho: marca, trilha e progresso da trilha -->
+  <header class="app-header">
+    <div class="app-header__inner">
+      <p class="brand">EduMind<span class="brand__cifrao">$</span></p>
+      <p class="app-header__trail">Trilha Primeiros passos · Lição 3 de 8</p>
+      <div class="trail-progress" role="progressbar" aria-label="Progresso na trilha"
+           aria-valuemin="0" aria-valuemax="8" aria-valuenow="3" aria-valuetext="Lição 3 de 8">
+        <span class="trail-progress__fill" style="--progresso: 37.5%"></span>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo" class="page">
+
+    <!-- ===== TELA 1: leitura + quiz ===== -->
+    <div id="tela-licao" class="lesson-layout">
+
+      <article class="lesson card" aria-labelledby="titulo-licao">
+        <p class="eyebrow">Microlição · 3 min de leitura</p>
+        <h1 id="titulo-licao" class="lesson__title">Necessidade ou desejo?</h1>
+
+        <figure class="lesson__figure">
+          <svg class="illustration" viewBox="0 0 320 170" role="img" aria-labelledby="ilustracao-titulo ilustracao-desc">
+            <title id="ilustracao-titulo">Ilustração: preciso ou quero?</title>
+            <desc id="ilustracao-desc">De um lado, com o rótulo "Preciso", um caderno e uma maçã. Do outro, com o rótulo "Quero", um fone de ouvido e um tênis. No meio, a palavra "ou".</desc>
+            <!-- lado necessidade -->
+            <rect x="0" y="0" width="160" height="170" rx="16" fill="#CCFBF1"/>
+            <rect x="144" y="0" width="16" height="170" fill="#CCFBF1"/>
+            <!-- lado desejo -->
+            <rect x="160" y="0" width="160" height="170" rx="16" fill="#FEF3C7"/>
+            <rect x="160" y="0" width="16" height="170" fill="#FEF3C7"/>
+            <text x="80" y="30" text-anchor="middle" class="illustration__label" fill="#115E59">PRECISO</text>
+            <text x="240" y="30" text-anchor="middle" class="illustration__label" fill="#92400E">QUERO</text>
+            <!-- caderno -->
+            <g transform="translate(30 50)">
+              <rect width="58" height="76" rx="6" fill="#0F766E"/>
+              <rect x="10" y="6" width="42" height="64" rx="3" fill="#FFFFFF"/>
+              <rect x="17" y="18" width="28" height="4" rx="2" fill="#99F6E4"/>
+              <rect x="17" y="28" width="28" height="4" rx="2" fill="#99F6E4"/>
+              <rect x="17" y="38" width="20" height="4" rx="2" fill="#99F6E4"/>
+              <circle cx="5" cy="14" r="3" fill="#134E4A"/>
+              <circle cx="5" cy="28" r="3" fill="#134E4A"/>
+              <circle cx="5" cy="42" r="3" fill="#134E4A"/>
+              <circle cx="5" cy="56" r="3" fill="#134E4A"/>
+            </g>
+            <!-- maçã -->
+            <g transform="translate(112 112)">
+              <path d="M0 -6 C -14 -16 -28 -4 -24 12 C -21 24 -10 30 0 25 C 10 30 21 24 24 12 C 28 -4 14 -16 0 -6 Z" fill="#E11D48"/>
+              <path d="M0 -6 Q 2 -16 6 -20" stroke="#134E4A" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <ellipse cx="11" cy="-17" rx="8" ry="4" transform="rotate(-25 11 -17)" fill="#16A34A"/>
+            </g>
+            <!-- fone de ouvido -->
+            <g transform="translate(206 54)">
+              <path d="M0 42 A 30 30 0 0 1 60 42" stroke="#1F2933" stroke-width="7" fill="none" stroke-linecap="round"/>
+              <rect x="-8" y="36" width="18" height="30" rx="8" fill="#F59E0B"/>
+              <rect x="50" y="36" width="18" height="30" rx="8" fill="#F59E0B"/>
+            </g>
+            <!-- tênis -->
+            <g transform="translate(222 120)">
+              <path d="M4 22 L4 6 Q14 4 22 -6 L36 -2 Q42 10 66 14 Q78 16 78 24 L78 26 L4 26 Z" fill="#FFFFFF" stroke="#1F2933" stroke-width="3" stroke-linejoin="round"/>
+              <rect x="2" y="24" width="78" height="8" rx="4" fill="#1F2933"/>
+              <path d="M26 4 L34 14 M34 1 L42 10" stroke="#0F766E" stroke-width="3" stroke-linecap="round"/>
+            </g>
+            <!-- "ou" -->
+            <circle cx="160" cy="90" r="20" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+            <text x="160" y="96" text-anchor="middle" class="illustration__ou" fill="#0F766E">ou</text>
+          </svg>
+        </figure>
+
+        <div class="lesson__text">
+          <p>
+            <strong class="tag tag--need">Necessidades</strong> são aquilo de que você precisa para viver e estudar:
+            alimentação, transporte para a escola, material escolar, remédios.
+            <strong class="tag tag--want">Desejos</strong> são coisas que deixam a vida mais gostosa, mas que podem esperar:
+            um tênis de marca, um fone novo, um lanche fora de casa.
+          </p>
+          <p>
+            A mesma coisa pode ser necessidade para uma pessoa e desejo para outra. Um celular simples pode ser
+            necessário para estudar; trocar de celular só porque saiu um modelo novo é um desejo.
+          </p>
+
+          <aside class="tip" aria-label="Dica">
+            <svg class="tip__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.2h5c0-.9.4-1.7 1.1-2.2A6 6 0 0 0 12 3Z"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <p>
+              Antes de comprar, faça duas perguntas:
+              <q class="tip__question">Eu preciso disso agora?</q> e
+              <q class="tip__question">O que acontece se eu esperar?</q>.
+              Esperar <strong>48 horas</strong> antes de uma compra por impulso ajuda a decidir melhor e a guardar
+              dinheiro para o que importa.
+            </p>
+          </aside>
+        </div>
+      </article>
+
+      <!-- Quiz -->
+      <section id="quiz" class="quiz card" aria-labelledby="quiz-contador" tabindex="-1">
+        <ol class="quiz__steps" aria-hidden="true">
+          <li class="quiz__step"></li>
+          <li class="quiz__step"></li>
+          <li class="quiz__step"></li>
+        </ol>
+
+        <p id="quiz-contador" class="eyebrow eyebrow--accent">Pergunta 1 de 3</p>
+        <fieldset class="quiz__fieldset">
+          <legend id="quiz-pergunta" class="quiz__question">Carregando pergunta…</legend>
+          <ul id="quiz-opcoes" class="options" role="list"></ul>
+        </fieldset>
+
+        <div id="quiz-feedback" class="feedback" role="status" aria-live="polite" tabindex="-1" hidden></div>
+
+        <div class="quiz__actions">
+          <button id="botao-proxima" class="btn btn--primary" type="button" hidden>
+            Próxima pergunta
+            <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===== TELA 2: resultado final ===== -->
+    <section id="tela-resultado" class="result card" aria-labelledby="resultado-titulo" tabindex="-1" hidden>
+      <div class="result__badge">
+        <svg class="badge" viewBox="0 0 120 140" role="img" aria-labelledby="badge-titulo">
+          <title id="badge-titulo">Ícone de conquista: medalha da lição Necessidade ou desejo</title>
+          <path d="M38 88 L26 136 L46 124 L56 140 L62 94 Z" fill="#0F766E"/>
+          <path d="M82 88 L94 136 L74 124 L64 140 L58 94 Z" fill="#115E59"/>
+          <circle cx="60" cy="56" r="50" fill="#F59E0B"/>
+          <circle cx="60" cy="56" r="42" fill="#FBBF24"/>
+          <circle cx="60" cy="56" r="42" fill="none" stroke="#FDE68A" stroke-width="3" stroke-dasharray="4 6"/>
+          <path d="M60 30 L67.6 46.4 L85.5 48.3 L72 60.4 L75.9 78 L60 69 L44.1 78 L48 60.4 L34.5 48.3 L52.4 46.4 Z" fill="#FFFFFF" stroke="#92400E" stroke-width="2.5" stroke-linejoin="round"/>
+        </svg>
+        <div class="confetti" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+      </div>
+
+      <p id="resultado-mensagem" class="eyebrow eyebrow--accent">Lição concluída</p>
+      <h2 id="resultado-titulo" class="result__score">
+        <span id="resultado-acertos">0</span> de 3
+        <span class="result__score-label">acertos no quiz</span>
+      </h2>
+
+      <div class="stars" aria-hidden="true">
+        <span class="star"></span><span class="star"></span><span class="star"></span>
+      </div>
+
+      <ul id="resultado-lista" class="result__list" aria-label="Resumo das respostas"></ul>
+
+      <div class="result__actions">
+        <button id="botao-continuar" class="btn btn--primary" type="button">Continuar a trilha</button>
+        <button id="botao-refazer" class="btn btn--outline" type="button">
+          <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Refazer o quiz
+        </button>
+      </div>
+      <p id="aviso-continuar" class="result__notice" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="js/quiz.js"></script>
+</body>
+</html>
